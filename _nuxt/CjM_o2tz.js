@@ -1,0 +1,1 @@
+import{ad as r,a as o,ae as t}from"./DsX3lnFG.js";const n=r((a,u)=>{const e=o();if(!e.user&&a.path!=="/login")return t("/login");if(e.user&&a.path==="/login")return t("/admin")});export{n as default};
